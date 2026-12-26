@@ -1,0 +1,30 @@
+AFD Transfer - No-Sale License 1.0
+Copyright (c) 2026 AFD (https://github.com/afdownloader). All rights reserved except as granted below.
+
+"Owner" means AFD, the holder of the GitHub account "afdownloader"
+(https://github.com/afdownloader).
+
+1. Permitted, free of charge: use (including inside a business), copy,
+   modify and share this software and modified versions of it.
+
+2. Not permitted: selling. No one other than the Owner may sell, rent or
+   charge any fee for this software or a modified version, alone or bundled
+   in another product or service, including paid downloads or paid access.
+
+3. Every shared copy or modified version must be free of charge, keep this
+   license and copyright notice, and state that it is based on AFD Transfer.
+
+4. Termination: any sale or offer for sale immediately ends all rights
+   granted to that person, without notice. They must stop distributing the
+   software and remove every listing. Further use or distribution infringes
+   the Owner's copyright, and the Owner may request takedown and take legal
+   action.
+
+5. The AFD names and logo may not be used to suggest that the Owner made or
+   endorses a modified version.
+
+6. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE OWNER
+   IS NOT LIABLE FOR ANY CLAIM OR DAMAGE ARISING FROM ITS USE.
+
+Third-party code: public/qrcode.js is by Kazuhiko Arase under the MIT License
+and is not covered by these restrictions.

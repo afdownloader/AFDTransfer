@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>AFD انتقال‌یار</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1><img src="icon.png" alt="">AFD انتقال‌یار</h1><span id="status">در حال اتصال</span></header>
+
+<form id="login" hidden>
+  <img src="logo.jpg" alt="AFD Transfer">
+  <h2>کد اتصال را وارد کنید</h2>
+  <p>کد ۶ رقمی روی صفحه‌ی کامپیوتر نمایش داده می‌شود.</p>
+  <input id="pin" inputmode="numeric" maxlength="6" required autocomplete="off" aria-label="کد اتصال" dir="ltr">
+  <button class="btn primary">اتصال</button>
+  <p id="err" role="alert"></p>
+</form>
+
+<main id="main" hidden>
+  <aside id="connect" hidden>
+    <h2>گوشی یا تبلت را وصل کنید</h2>
+    <p>به همین Wi‑Fi وصل شوید و کد را با دوربین اسکن کنید.</p>
+    <div id="qr"></div>
+    <select id="ip" dir="ltr" aria-label="آدرس شبکه"></select>
+    <p>کد اتصال</p>
+    <strong id="pinShow" dir="ltr"></strong>
+  </aside>
+  <section>
+    <label id="drop">
+      <input id="input" type="file" multiple>
+      <b>ارسال فایل</b>
+      <span>برای انتخاب بزنید یا فایل‌ها را اینجا رها کنید</span>
+    </label>
+    <ul id="queue" aria-live="polite"></ul>
+    <h2>فایل‌های مشترک</h2>
+    <p id="empty" hidden>هنوز فایلی نیست. اولین فایل را از همین دستگاه بفرستید.</p>
+    <ul id="list"></ul>
+  </section>
+</main>
+<footer>© AFD. این برنامه رایگان است و فروش آن ممنوع است.</footer>
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

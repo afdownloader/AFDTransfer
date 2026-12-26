@@ -1,0 +1,9 @@
+{
+  "name": "afd-transfer",
+  "version": "1.0.0",
+  "description": "Offline LAN file transfer",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "SEE LICENSE IN LICENSE"
+}
